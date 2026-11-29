@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         粟湾在线课程自动连播
+// @name         粟湾课程自动连播（重庆城市科技学院）
 // @name:en      Suwankj Course Auto Next
 // @namespace    https://github.com/Piginn/suwankj-auto-next
-// @version      2.0.4
+// @version      2.0.5
 // @description  粟湾平台（如重庆城市科技学院）课程自动连播：视频播完自动进入下一节，遇到测验节点自动跳过，支持 1~2 倍速、卡顿自恢复与运行面板。请遵守所在平台与学校的规定。
 // @tag          重庆城市科技学院
 // @tag          城科
