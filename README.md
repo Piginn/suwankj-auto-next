@@ -50,6 +50,14 @@ https://raw.githubusercontent.com/Piginn/suwankj-auto-next/main/suwankj-auto-nex
 
 在本仓库页面点开 `suwankj-auto-next.user.js`，点右上角 **Raw** 或 **Download**，把下载到的文件拖进浏览器窗口即可。
 
+**方式 C：从脚本猫安装**
+
+脚本猫市场里搜「粟湾」或「自动连播」，也可以直接访问脚本页：
+
+```
+https://scriptcat.org/zh-CN/script-show-page/9329
+```
+
 ### 3. 生效
 
 打开课程学习页（地址形如 `https://xxx.suwankj.com/user/node?nodeId=...`），右下角会出现深色面板。
