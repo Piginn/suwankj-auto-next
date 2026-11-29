@@ -38,9 +38,15 @@
 https://cdn.jsdelivr.net/gh/Piginn/suwankj-auto-next@main/suwankj-auto-next.user.js
 ```
 
+如果上面的 CDN 打不开（部分网络环境无法访问 jsDelivr），换成 GitHub 原生地址：
+
+```
+https://raw.githubusercontent.com/Piginn/suwankj-auto-next/main/suwankj-auto-next.user.js
+```
+
 **方式 B：手动**
 
-下载 `suwankj-auto-next.user.js`，把文件拖进浏览器窗口即可。
+在本仓库页面点开 `suwankj-auto-next.user.js`，点右上角 **Raw** 或 **Download**，把下载到的文件拖进浏览器窗口即可。
 
 ### 3. 生效
 
